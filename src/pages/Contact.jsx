@@ -198,18 +198,32 @@ export default function Contact() {
                     </div>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-                    <div style={{ width: '42px', height: '42px', borderRadius: '50%', background: 'rgba(242, 194, 114, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)', flexShrink: 0 }}>
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    </div>
+                    <svg width="42" height="42" viewBox="0 0 60 60" role="img" aria-label="India" style={{ borderRadius: '50%', display: 'block', flexShrink: 0 }}>
+                      <path fill="#fff" d="M0 0h60v60H0z" />
+                      <path fill="#FF9933" d="M0 0h60v20H0z" />
+                      <path fill="#138808" d="M0 40h60v20H0z" />
+                      <g stroke="#000080" fill="none">
+                        <circle cx="30" cy="30" r="8" strokeWidth="1.4" />
+                        {Array.from({ length: 12 }, (_, i) => (
+                          <path key={i} d="M30 22v16" strokeWidth="0.6" transform={`rotate(${i * 15} 30 30)`} />
+                        ))}
+                      </g>
+                      <circle cx="30" cy="30" r="1.6" fill="#000080" />
+                    </svg>
                     <div>
                       <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>India Office</div>
                       <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Innovations Private Limited<br />Plot No. M 42/1, Medical Devices Park, Sultanpur,<br />Near Patancheru, Hyderabad, Telangana, 502319, India</address>
                     </div>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-                    <div style={{ width: '42px', height: '42px', borderRadius: '50%', background: 'rgba(242, 194, 114, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)', flexShrink: 0 }}>
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    </div>
+                    <svg width="42" height="42" viewBox="30 0 60 60" role="img" aria-label="United Kingdom" style={{ borderRadius: '50%', display: 'block', flexShrink: 0 }}>
+                      <clipPath id="ukSaltire"><path d="M60 30h60v30zv30H0zH0V0zV0h60z" /></clipPath>
+                      <path fill="#012169" d="M0 0h120v60H0z" />
+                      <path d="M0 0l120 60M120 0L0 60" stroke="#fff" strokeWidth="12" />
+                      <path d="M0 0l120 60M120 0L0 60" clipPath="url(#ukSaltire)" stroke="#C8102E" strokeWidth="8" />
+                      <path d="M60 0v60M0 30h120" stroke="#fff" strokeWidth="20" />
+                      <path d="M60 0v60M0 30h120" stroke="#C8102E" strokeWidth="12" />
+                    </svg>
                     <div>
                       <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>UK Registered Office</div>
                       <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Limited<br />4a Fircroft Business Centre, Fircroft Way,<br />Edenbridge, Kent, TN8 6EN, United Kingdom</address>
