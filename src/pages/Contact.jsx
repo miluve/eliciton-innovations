@@ -202,8 +202,8 @@ export default function Contact() {
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                     </div>
                     <div>
-                      <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>UK Registered Office</div>
-                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Limited<br />4a Fircroft Business Centre, Fircroft Way,<br />Edenbridge, Kent, TN8 6EN, United Kingdom</address>
+                      <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>India Office</div>
+                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Innovations Private Limited<br />Plot No. M 42/1, Medical Devices Park, Sultanpur,<br />Near Patancheru, Hyderabad, Telangana, 502319, India</address>
                     </div>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
@@ -211,8 +211,8 @@ export default function Contact() {
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                     </div>
                     <div>
-                      <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>India Office</div>
-                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Innovations Private Limited<br />Plot No. M 42/1, Medical Devices Park, Sultanpur,<br />Near Patancheru, Hyderabad, Telangana, 502319, India</address>
+                      <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>UK Registered Office</div>
+                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Limited<br />4a Fircroft Business Centre, Fircroft Way,<br />Edenbridge, Kent, TN8 6EN, United Kingdom</address>
                     </div>
                   </div>
                 </div>
