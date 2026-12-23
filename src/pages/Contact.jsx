@@ -194,7 +194,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>Email</div>
-                      <a href="mailto:elicitoninnovations@gmail.com" style={{ color: '#fff', textDecoration: 'none', fontWeight: '500', fontSize: '15.5px', transition: 'color 0.2s', wordBreak: 'break-all' }} onMouseOver={(e) => e.target.style.color = 'var(--gold)'} onMouseOut={(e) => e.target.style.color = '#fff'}>elicitoninnovations@gmail.com</a>
+                      <a href="mailto:info@eliciton.com" style={{ color: '#fff', textDecoration: 'none', fontWeight: '500', fontSize: '15.5px', transition: 'color 0.2s', wordBreak: 'break-all' }} onMouseOver={(e) => e.target.style.color = 'var(--gold)'} onMouseOut={(e) => e.target.style.color = '#fff'}>info@eliciton.com</a>
                     </div>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
@@ -203,7 +203,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.6)', marginBottom: '4px', fontWeight: '600', letterSpacing: '0.03em' }}>UK Registered Office</div>
-                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Limited<br />Office 3, 4a Fircroft Business Centre, Fircroft Way,<br />Edenbridge, Kent, TN8 6EN, United Kingdom</address>
+                      <address style={{ fontStyle: 'normal', color: '#fff', fontWeight: '500', fontSize: '15.5px', lineHeight: '1.5' }}>Eliciton Limited<br />4a Fircroft Business Centre, Fircroft Way,<br />Edenbridge, Kent, TN8 6EN, United Kingdom</address>
                     </div>
                   </div>
                 </div>
